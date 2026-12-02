@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Replace the src below with your actual logo URL once generated -->
-<img src="https://via.placeholder.com/120x120/0F172A/6366F1?text=V" width="90" alt="Velstro Logo" />
+<img src="https://raw.githubusercontent.com/velstro/.github/main/profile/logo.jpeg" width="320" alt="Velstro Logo" />
 
 <h1>Velstro</h1>
 
